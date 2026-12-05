@@ -10,20 +10,21 @@ const links = [
     icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.6 6.5h.01"/></svg>',
   },
   {
-    label: "LinkedIn",
-    url: "https://linkedin.com/in/SEU_PERFIL",
-    icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5V18M6.5 6.5v.01M10.5 18v-8.5h3v1.3a3 3 0 0 1 5.5 1.7V18M10.5 13a3.5 3.5 0 0 1 7 0"/></svg>',
+    label: "Landing page",
+    url: "https://SEU_LINK_DA_LANDING_PAGE",
+    icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 8.5h17M7 6.5h.01M10 6.5h.01M7 12h10M7 15.5h7"/></svg>',
   },
   {
-    label: "E-mail",
-    url: "mailto:SEU_EMAIL",
-    icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="m4.5 7 7.5 5.5L19.5 7"/></svg>',
+    label: "Localização",
+    url: "https://www.google.com/maps/search/?api=1&query=SEU_ENDERECO",
+    icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>',
   },
 ];
 
 const linkList = document.querySelector("#link-list");
 const linkHint = document.querySelector("#link-hint");
 const placeholderPattern = /SEU_|#$/i;
+document.querySelector("#copyright-year").textContent = String(new Date().getFullYear());
 
 for (const link of links) {
   const isPlaceholder = placeholderPattern.test(link.url);

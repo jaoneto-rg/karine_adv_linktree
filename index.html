@@ -7,7 +7,7 @@
       name="description"
       content="Informações e canais de atendimento de Karine na área de Direito Previdenciário."
     />
-    <meta name="theme-color" content="#4a1520" />
+    <meta name="theme-color" content="#c9d2da" />
     <title>Karine | Direito Previdenciário</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -21,11 +21,14 @@
   </head>
   <body>
     <main class="page-shell">
-      <div class="decor decor-top" aria-hidden="true"></div>
-      <div class="decor decor-bottom" aria-hidden="true"></div>
-
       <section class="profile-card" aria-labelledby="profile-name">
         <div class="brand-mark" aria-hidden="true">K</div>
+
+        <nav class="links" aria-label="Canais de contato">
+          <p class="links-heading visually-hidden">Encontre-me por aqui</p>
+          <div id="link-list" class="link-list"></div>
+          <p id="link-hint" class="link-hint" role="status" aria-live="polite"></p>
+        </nav>
 
         <p class="eyebrow">Atendimento jurídico</p>
         <h1 id="profile-name">Karine</h1>
@@ -35,25 +38,19 @@
           previdenciários.
         </p>
 
-        <div class="divider" aria-hidden="true">
-          <span></span>
-          <svg viewBox="0 0 24 24" fill="none">
-            <path d="M12 3.5v17M7 6.5h10M7 17.5h10M8.5 6.5 5 14h7L8.5 6.5Zm7 0L12 14h7l-3.5-7.5Z" />
-          </svg>
-          <span></span>
-        </div>
-
-        <nav class="links" aria-label="Canais de contato">
-          <p class="links-heading">Encontre-me por aqui</p>
-          <div id="link-list" class="link-list"></div>
-          <p id="link-hint" class="link-hint" role="status" aria-live="polite"></p>
-        </nav>
-
         <footer class="footer">
           <p>Conteúdo informativo. Cada caso merece uma análise individual.</p>
           <span class="footer-line"></span>
           <p class="footer-credit">Feito com cuidado <span aria-hidden="true">✦</span></p>
         </footer>
+
+        <div class="copyright">
+          <p>
+            © <span id="copyright-year"></span>
+            <a href="https://github.com/jaoneto-rg" target="_blank" rel="noopener noreferrer">João A. M. Neto</a>.
+            All rights reserved.
+          </p>
+        </div>
       </section>
     </main>
   </body>
