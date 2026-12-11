@@ -59,22 +59,15 @@ a {
   text-align: center;
 }
 
-.brand-mark {
+.brand-photo {
   position: absolute;
   z-index: 1;
   top: 380px;
   left: 50%;
-  display: grid;
   width: 100px;
   height: 100px;
   transform: translateX(-50%);
-  place-items: center;
-  border-radius: 50%;
-  border: 2px solid var(--gold);
-  background: var(--graphite);
-  color: var(--ivory);
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: 40px;
+  object-fit: contain;
 }
 
 .visually-hidden {
@@ -280,7 +273,7 @@ h1 {
     padding-top: min(438px, calc(67vh + 8px));
   }
 
-  .brand-mark {
+  .brand-photo {
     top: min(380px, calc(67vh - 50px));
   }
 
