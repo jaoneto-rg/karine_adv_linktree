@@ -1,12 +1,12 @@
 const links = [
   {
     label: "WhatsApp",
-    url: "https://wa.me/SEU_NUMERO_COM_DDI",
+    url: "https://wa.me/558299550828",
     icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.7a8 8 0 0 1-11.8 7l-4.2 1.1 1.1-4.1A8 8 0 1 1 20 11.7Z"/><path d="M9 8.5c.2-.5.5-.5.8-.5h.3c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.5.6c-.2.2-.2.4-.1.6.4.7 1 1.3 1.7 1.7.2.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.3.1.4.3.4.5 0 .3-.1.8-.5 1.2-.4.4-1 .6-1.6.5-1-.1-2.2-.7-3.4-1.7-1-.9-1.8-2.1-2-3.1-.2-.9.1-1.7.4-2.2Z"/></svg>',
   },
   {
     label: "Instagram",
-    url: "https://instagram.com/SEU_PERFIL",
+    url: "https://www.instagram.com/karineferreira_adv/",
     icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.6 6.5h.01"/></svg>',
   },
   {
@@ -16,7 +16,7 @@ const links = [
   },
   {
     label: "Localização",
-    url: "https://www.google.com/maps/search/?api=1&query=SEU_ENDERECO",
+    url: "https://maps.app.goo.gl/mgudLYm39YPLvuDJ6",
     icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>',
   },
 ];
